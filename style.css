@@ -852,23 +852,27 @@ h1 .pink {
     }
 
     .hero {
-        padding: 55px 0;
+        padding: 55px 0 35px;
+        gap: 8px;
     }
 
     .hero-art {
-        min-height: 330px;
+        min-height: 320px;
+        margin-top: 8px;
     }
 
     .ticket {
-        width: 65%;
-        max-width: 240px;
-        padding: 17px;
+        width: 52%;
+        max-width: 185px;
+        aspect-ratio: .62;
+        padding: 15px;
     }
 
     .sticker {
-        right: 0;
-        top: 35px;
-        font-size: .75rem;
+        right: 5px;
+        top: 30px;
+        font-size: .68rem;
+        padding: 10px 12px;
     }
 
     .section {
@@ -907,7 +911,10 @@ h1 .pink {
         margin-top: 8px;
     }
 
+    /* MINIATURAS DOS VÍDEOS */
+
     .video-thumbnail {
+    position: relative;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -916,20 +923,20 @@ h1 .pink {
     overflow: hidden;
 }
 
-.video-thumbnail img {
-    width: auto;
-    height: 250px;
-    max-width: 90%;
-    object-fit: contain;
-    display: block;
-    transition: transform 0.4s ease;
-}
+    .video-thumbnail img {
+        width: auto;
+        height: 250px;
+        max-width: 90%;
+        object-fit: contain;
+        display: block;
+        transition: transform 0.4s ease;
+    }
 
-.video-thumbnail:hover img {
-    transform: scale(1.05);
-}
+    .video-thumbnail:hover img {
+        transform: scale(1.05);
+    }
 
-.play-button {
+    .play-button {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -943,32 +950,34 @@ h1 .pink {
     align-items: center;
     justify-content: center;
     font-size: 22px;
+    z-index: 2;
+    pointer-events: none;
 }
 
-.content-info a {
-    display: inline-block;
-    margin-top: 12px;
-    color: #D5FF00;
-    font-weight: bold;
-    text-decoration: none;
-}
+    .content-info a {
+        display: inline-block;
+        margin-top: 12px;
+        color: #D5FF00;
+        font-weight: bold;
+        text-decoration: none;
+    }
 
-.content-info a:hover {
-    text-decoration: underline;
-}
+    .content-info a:hover {
+        text-decoration: underline;
+    }
 
-.content-card .image-slot a {
-    display: block;
-    width: 100%;
-    height: 100%;
-    overflow: hidden;
-}
+    .content-card .image-slot a {
+        display: block;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
 
-.content-card .image-slot a img {
-    transition: transform 0.3s ease;
-}
+    .content-card .image-slot a img {
+        transition: transform 0.3s ease;
+    }
 
-.content-card .image-slot a:hover img {
-    transform: scale(1.04);
-}
+    .content-card .image-slot a:hover img {
+        transform: scale(1.04);
+    }
 }
